@@ -1,0 +1,272 @@
+{
+  "songs": [
+    {
+      "songName": "Tell Your World",
+      "artist": "livetune",
+      "singers": "Hatsune Miku",
+      "category": "VIRTUAL SINGER",
+      "chartFileName": "Sonolus/TellYourWorld/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/TellYourWorld/easy.sonolus.json",
+        "Sonolus/TellYourWorld/normal.sonolus.json",
+        "Sonolus/TellYourWorld/hard.sonolus.json",
+        "Sonolus/TellYourWorld/expert.sonolus.json",
+        "Sonolus/TellYourWorld/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/TellYourWorld/bgm.mp3",
+      "imageFileName": "Sonolus/TellYourWorld/cover.png",
+      "bpm": 150,
+      "starRating": 4,
+      "difficultyLevels": [
+        5,
+        10,
+        16,
+        22,
+        26
+      ]
+    },
+    {
+      "songName": "Senbonzakura",
+      "artist": "Kurousa",
+      "singers": "Hatsune Miku",
+      "category": "VIRTUAL SINGER",
+      "chartFileName": "Sonolus/Senbonzakura/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/Senbonzakura/easy.sonolus.json",
+        "Sonolus/Senbonzakura/normal.sonolus.json",
+        "Sonolus/Senbonzakura/hard.sonolus.json",
+        "Sonolus/Senbonzakura/expert.sonolus.json",
+        "Sonolus/Senbonzakura/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/Senbonzakura/bgm.mp3",
+      "imageFileName": "Sonolus/Senbonzakura/cover.png",
+      "bpm": 154,
+      "starRating": 5,
+      "difficultyLevels": [
+        7,
+        14,
+        20,
+        26,
+        32
+      ]
+    },
+    {
+      "songName": "Tokyo Teddy Bear",
+      "artist": "Neru",
+      "singers": "Kagamine Rin & Ichika Hoshino & Saki Tenma & Honami Mochizuki & Shiho Hinomori",
+      "category": "Leo/need",
+      "chartFileName": "Sonolus/TokyoTeddyBear/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/TokyoTeddyBear/easy.sonolus.json",
+        "Sonolus/TokyoTeddyBear/normal.sonolus.json",
+        "Sonolus/TokyoTeddyBear/hard.sonolus.json",
+        "Sonolus/TokyoTeddyBear/expert.sonolus.json",
+        "Sonolus/TokyoTeddyBear/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/TokyoTeddyBear/bgm.mp3",
+      "imageFileName": "Sonolus/TokyoTeddyBear/cover.png",
+      "bpm": 204,
+      "starRating": 5,
+      "difficultyLevels": [
+        9,
+        13,
+        18,
+        28,
+        31
+      ]
+    },
+    {
+      "songName": "HIBANA -Reloaded-",
+      "artist": "DECO*27",
+      "singers": "Hatsune Miku & Ichika Hoshino",
+      "category": "Leo/need",
+      "chartFileName": "Sonolus/HibanaReloaded/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/HibanaReloaded/easy.sonolus.json",
+        "Sonolus/HibanaReloaded/normal.sonolus.json",
+        "Sonolus/HibanaReloaded/hard.sonolus.json",
+        "Sonolus/HibanaReloaded/expert.sonolus.json",
+        "Sonolus/HibanaReloaded/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/HibanaReloaded/bgm.mp3",
+      "imageFileName": "Sonolus/HibanaReloaded/cover.png",
+      "bpm": 200,
+      "starRating": 5,
+      "difficultyLevels": [
+        9,
+        14,
+        19,
+        29,
+        33
+      ]
+    },
+    {
+      "songName": "Viva Happy",
+      "artist": "Mitchie M",
+      "singers": "Hatsune Miku & Minori Hanasato & Haruka Kiritani & Airi Momoi & Shizuku Hinomori",
+      "category": "MORE MORE JUMP!",
+      "chartFileName": "Sonolus/VivaHappy/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/VivaHappy/easy.sonolus.json",
+        "Sonolus/VivaHappy/normal.sonolus.json",
+        "Sonolus/VivaHappy/hard.sonolus.json",
+        "Sonolus/VivaHappy/expert.sonolus.json",
+        "Sonolus/VivaHappy/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/VivaHappy/bgm.mp3",
+      "imageFileName": "Sonolus/VivaHappy/cover.png",
+      "bpm": 148,
+      "starRating": 4,
+      "difficultyLevels": [
+        6,
+        12,
+        17,
+        24,
+        29
+      ]
+    },
+    {
+      "songName": "Ifuudoudou",
+      "artist": "Umetora",
+      "singers": "KAITO & Akito Shinonome & Toya Aoyagi",
+      "category": "Vivid BAD SQUAD",
+      "chartFileName": "Sonolus/Ifuudoudou/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/Ifuudoudou/easy.sonolus.json",
+        "Sonolus/Ifuudoudou/normal.sonolus.json",
+        "Sonolus/Ifuudoudou/hard.sonolus.json",
+        "Sonolus/Ifuudoudou/expert.sonolus.json",
+        "Sonolus/Ifuudoudou/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/Ifuudoudou/bgm.mp3",
+      "imageFileName": "Sonolus/Ifuudoudou/cover.png",
+      "bpm": 130,
+      "starRating": 4,
+      "difficultyLevels": [
+        6,
+        12,
+        17,
+        24,
+        28
+      ]
+    },
+    {
+      "songName": "Tondemo-Wonderz",
+      "artist": "sasakure.UK",
+      "singers": "Tsukasa Tenma & KAITO & Emu Otori & Nene Kusanagi & Rui Kamishiro",
+      "category": "Wonderlands x Showtime",
+      "chartFileName": "Sonolus/TondemoWonderz/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/TondemoWonderz/easy.sonolus.json",
+        "Sonolus/TondemoWonderz/normal.sonolus.json",
+        "Sonolus/TondemoWonderz/hard.sonolus.json",
+        "Sonolus/TondemoWonderz/expert.sonolus.json",
+        "Sonolus/TondemoWonderz/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/TondemoWonderz/bgm.mp3",
+      "imageFileName": "Sonolus/TondemoWonderz/cover.png",
+      "bpm": 172,
+      "starRating": 5,
+      "difficultyLevels": [
+        9,
+        14,
+        19,
+        27,
+        32
+      ]
+    },
+    {
+      "songName": "bug",
+      "artist": "Kairiki Bear",
+      "singers": "Mafuyu Asahina & Kagamine Len & Kanade Yoisaki & Ena Shinonome & Mizuki Akiyama",
+      "category": "25-ji, Nightcord de.",
+      "chartFileName": "Sonolus/Bug/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/Bug/easy.sonolus.json",
+        "Sonolus/Bug/normal.sonolus.json",
+        "Sonolus/Bug/hard.sonolus.json",
+        "Sonolus/Bug/expert.sonolus.json",
+        "Sonolus/Bug/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/Bug/bgm.mp3",
+      "imageFileName": "Sonolus/Bug/cover.png",
+      "bpm": 186,
+      "starRating": 5,
+      "difficultyLevels": [
+        9,
+        13,
+        19,
+        26,
+        32
+      ]
+    },
+    {
+      "songName": "Lagtrain",
+      "artist": "Inabakumori",
+      "singers": "MEIKO & Kanade Yoisaki & Mizuki Akiyama",
+      "category": "25-ji, Nightcord de.",
+      "chartFileName": "Sonolus/Lagtrain/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/Lagtrain/easy.sonolus.json",
+        "Sonolus/Lagtrain/normal.sonolus.json",
+        "Sonolus/Lagtrain/hard.sonolus.json",
+        "Sonolus/Lagtrain/expert.sonolus.json",
+        "Sonolus/Lagtrain/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/Lagtrain/bgm.mp3",
+      "imageFileName": "Sonolus/Lagtrain/cover.png",
+      "bpm": 147,
+      "starRating": 3,
+      "difficultyLevels": [
+        6,
+        13,
+        16,
+        23,
+        27
+      ]
+    },
+    {
+      "songName": "Into The Night",
+      "artist": "YOASOBI",
+      "singers": "Hatsune Miku",
+      "category": "Autre",
+      "chartFileName": "Sonolus/IntoTheNight/master.sonolus.json",
+      "difficultyChartFiles": [
+        "Sonolus/IntoTheNight/easy.sonolus.json",
+        "Sonolus/IntoTheNight/normal.sonolus.json",
+        "Sonolus/IntoTheNight/hard.sonolus.json",
+        "Sonolus/IntoTheNight/expert.sonolus.json",
+        "Sonolus/IntoTheNight/master.sonolus.json"
+      ],
+      "audioFileName": "Sonolus/IntoTheNight/bgm.mp3",
+      "imageFileName": "Sonolus/IntoTheNight/cover.png",
+      "bpm": 130,
+      "starRating": 4,
+      "difficultyLevels": [
+        6,
+        11,
+        18,
+        25,
+        30
+      ]
+    },
+    {
+      "songName": "ループザルーム",
+      "artist": "ルシノ",
+      "singers": "ルシノ / 初音ミク",
+      "category": "VIRTUAL SINGER",
+      "chartFileName": "Sonolus/LoopTheRoom/expert.sonolus.json",
+      "audioFileName": "Sonolus/LoopTheRoom/bgm.mp3",
+      "imageFileName": "Sonolus/LoopTheRoom/cover.png",
+      "bpm": 162,
+      "starRating": 4,
+      "difficultyLevels": [
+        7,
+        12,
+        18,
+        25,
+        25
+      ]
+    }
+  ]
+}
