@@ -1,11 +1,11 @@
 # Fichiers > 100 Mo reconstitués automatiquement par GitHub Actions depuis .part*
-Libraries/libiPhone-lib.a
-Data/resources.assets.resS
+/Libraries/libiPhone-lib.a
+/Data/resources.assets.resS
 
-# Dossiers de debug/build locaux inutiles pour l'IPA
-kozu_BurstDebugInformation_DoNotShip/
-build/
-DerivedData/
+# Dossiers de debug/build locaux à la racine uniquement
+/kozu_BurstDebugInformation_DoNotShip/
+/build/
+/DerivedData/
 *.xcarchive
 *.ipa
 .DS_Store
