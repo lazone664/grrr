@@ -26,15 +26,21 @@ jobs:
       - name: Fix Windows-exported paths & script permissions
         run: |
           find . -name "*.sh" -exec chmod +x {} +
-          chmod +x Il2CppOutputProject/IL2CPP/build/deploy_*/il2cpp* 2>/dev/null || true
-          chmod +x Il2CppOutputProject/IL2CPP/build/deploy_*/bee_backend/mac-*/* 2>/dev/null || true
-          # Remove Windows-specific usymtool.exe path injected by Unity Windows export
-          perl -i -pe 's/--usymtool-path=\\"[^\\"]*\\"//g' Unity-iPhone.xcodeproj/project.pbxproj
+          chmod -R +x Il2CppOutputProject/IL2CPP/build
+          python3 -c '
+          import re
+          p = "Unity-iPhone.xcodeproj/project.pbxproj"
+          txt = open(p, encoding="utf-8").read()
+          txt = re.sub(r"\s*--usymtool-path=\\\".*?\\\"", "", txt)
+          open(p, "w", encoding="utf-8").write(txt)
+          print("Removed Windows usymtool-path from project.pbxproj; remaining E:/ refs:", "E:/" in txt)
+          '
 
       - name: Build unsigned xcarchive
         run: |
           xcodebuild -version
-          xcodebuild archive \
+          set -o pipefail
+          if ! xcodebuild archive \
             -project Unity-iPhone.xcodeproj \
             -scheme Unity-iPhone \
             -sdk iphoneos \
@@ -43,7 +49,13 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_ENTITLEMENTS="" \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO > xcodebuild.log 2>&1; then
+            echo "=== XCODEBUILD ERRORS ==="
+            grep -E -i "(error:|il2cpp|fatal|permission|exception|denied|failed)" xcodebuild.log | tail -n 60 || true
+            echo "=== LOG TAIL ==="
+            tail -n 60 xcodebuild.log
+            exit 1
+          fi
 
       - name: Package Payload into kozu.ipa
         run: |
